@@ -223,8 +223,8 @@ Understanding model limitations is as important as building the model.
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/DecodeLabs-AI-Projects.git
-cd DecodeLabs-AI-Projects/Project4
+git clone https://github.com/Odicoson/DecodeLabs-Task4-OdinakaRitaNwankwo
+cd C:\Users\HomePC\PycharmProjects\Project4
 ```
 
 **2. Install dependencies**
@@ -310,3 +310,5 @@ This exact pipeline powers real commercial systems:
 | Social Media | Automatic content moderation |
 
  
+Intern
+Odinaka Nwankwo
